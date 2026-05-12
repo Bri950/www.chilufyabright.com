@@ -413,49 +413,52 @@
         }
 
         .image-wrapper {
-            position: relative;
-            width: 380px;
-            height: 380px;
-        }
+    position: relative;
+    width: 380px;
+    height: 380px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ffffff, #e0e7ff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
 
-        .profile-img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            border-radius: 50%;
-            border: 6px solid rgba(255,255,255,0.3);
-            box-shadow: var(--shadow-xl);
-            position: relative;
-            z-index: 1;
-        }
+.profile-img {
+    width: 75%;
+    height: 75%;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 50%;
+    background: black;
+    padding: 15px;
+    transition: transform 0.3s ease;
+}
 
-        .image-ring {
-            position: absolute;
-            top: -20px;
-            left: -20px;
-            right: -20px;
-            bottom: -20px;
-            border: 3px dashed rgba(255,255,255,0.4);
-            border-radius: 50%;
-            animation: spin 20s linear infinite;
-        }
+.profile-img:hover {
+    transform: scale(1.05);
+}
 
-        .image-dots {
-            position: absolute;
-            top: -30px;
-            left: -30px;
-            right: -30px;
-            bottom: -30px;
-        }
+.image-ring {
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    right: -20px;
+    bottom: -20px;
+    border: 3px dashed rgba(67,97,238,0.5);
+    border-radius: 50%;
+    animation: spin 20s linear infinite;
+    pointer-events: none;
+}
 
-        .dot {
-            position: absolute;
-            width: 10px;
-            height: 10px;
-            background: #ffd700;
-            border-radius: 50%;
-            animation: pulse 2s ease-in-out infinite;
-        }
+.image-dots {
+    position: absolute;
+    top: -30px;
+    left: -30px;
+    right: -30px;
+    bottom: -30px;
+    pointer-events: none;
+}
 
         .dot:nth-child(1) { top: 10%; left: 0; animation-delay: 0s; }
         .dot:nth-child(2) { top: 30%; right: 0; animation-delay: 0.5s; }
@@ -518,7 +521,7 @@
         }
 
         .info-card {
-            background: var(--white);
+            background: var(--black);
             padding: 35px 25px;
             border-radius: var(--radius-lg);
             text-align: center;
@@ -1108,12 +1111,12 @@
         <div class="nav-container">
             <a href="#" class="logo" onclick="navigateTo('home')">
                 <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='45' height='45' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%234361ee'/%3E%3Ctext x='50' y='65' text-anchor='middle' fill='white' font-size='40' font-weight='bold'%3EBC%3C/text%3E%3C/svg%3E" alt="University Logo" class="uni-logo">
-                <span class="logo-text">BRIGHT CHILUFYA</span>
+                <span class="logo-text">BRIGHT CHILUFYA 20241321</span>
             </a>
             <ul class="nav-menu" id="navMenu">
                 <li><a href="#" class="nav-link active" onclick="navigateTo('home')" data-page="home">🏠 Home</a></li>
-                <li><a href="#" class="nav-link" onclick="navigateTo('about')" data-page="about">👤 About</a></li>
-                <li><a href="#" class="nav-link" onclick="navigateTo('contact')" data-page="contact">📧 Contact</a></li>
+                <li><a href="#" class="nav-link" onclick="navigateTo('about')" data-page="about">👤 ABOUT</a></li>
+                <li><a href="#" class="nav-link" onclick="navigateTo('contact')" data-page="contact"> Contact</a></li>
             </ul>
             <button class="hamburger" id="hamburger" onclick="toggleMenu()">
                 <span></span><span></span><span></span>
@@ -1127,8 +1130,8 @@
         <section class="hero">
             <div class="hero-content">
                 <div class="hero-text">
-                    <span class="hero-badge">👋 Welcome to my Website</span>
-                    <h1>WELCOME <span class="highlight">BRIGHT CHILUFYA</span></h1>
+                    <span class="hero-badge"> Welcome to my Website</span>
+                    <h1>WELCOME TO <span class="highlight">KAPASA MAKASA UNIVERSITY(KMU) </span></h1>
                     <p class="typing-text" id="typingText"></p>
                     <p class="hero-description">
                         Passionate Cyber Security student dedicated to creating innovative 
@@ -1154,7 +1157,7 @@
                             📖 Learn More
                         </a>
                         <a href="#" class="btn btn-outline" onclick="navigateTo('contact')">
-                            💬 Get In Touch
+                            💬 LETS CONNECT
                         </a>
                     </div>
                 </div>
@@ -1167,7 +1170,7 @@
                             <span class="dot"></span>
                         </div>
                         <div class="image-ring"></div>
-                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='380' height='380' viewBox='0 0 380 380'%3E%3Ccircle cx='190' cy='190' r='185' fill='%23e0e7ff'/%3E%3Ccircle cx='190' cy='150' r='60' fill='%234361ee'/%3E%3Cellipse cx='190' cy='280' rx='90' ry='50' fill='%234361ee'/%3E%3C/svg%3E" alt="Profile Picture" class="profile-img">
+                        <img src="images/KMU.JPG" alt="KMU Logo" class="kmu-logo">
                     </div>
                 </div>
             </div>
@@ -1323,7 +1326,7 @@
                             </div>
                         </div>
                         <div class="contact-info-item">
-                            <span class="contact-icon">📍</span>
+                            <span class="contact-icon"></span>
                             <div>
                                 <strong>Location</strong>
                                 <p>CHINSALI</p>
@@ -1356,7 +1359,7 @@
                                 <label for="message">Message *</label>
                                 <textarea id="message" placeholder="Write your message here..." required></textarea>
                             </div>
-                            <button type="submit" class="btn-submit">🚀 Send Message</button>
+                            <button type="submit" class="btn-submit"> Send Message</button>
                         </form>
                         <div class="form-message" id="formMessage"></div>
                     </div>
@@ -1400,12 +1403,12 @@
                     <ul>
                         <li>📧 Bright@example.com</li>
                         <li>📱 +260 0972844443</li>
-                        <li>📍 CHINSALI</li>
+                        <li> CHINSALI</li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>© 2026 BRIGHT CHILUFYA. All Rights Reserved. | Designed with ❤️</p>
+                <p>© 2026 BRIGHT CHILUFYA. All Rights Reserved. | Designed with LOVE</p>
             </div>
         </div>
     </footer>
